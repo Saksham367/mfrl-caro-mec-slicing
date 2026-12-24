@@ -1,0 +1,290 @@
+{
+"yang2018meanfield": {
+"bib": "@inproceedings{yang2018meanfield,\n  author = {Yaodong Yang and Rui Luo and Minne Li and Ming Quan Zhou and Weinan Zhang and Jun Wang},\n  title = {{Mean Field Multi-Agent Reinforcement Learning}},\n  year = {2018},\n  doi = {10.48550/arxiv.1802.05438},\n  booktitle = {International Conference on Machine Learning (ICML)}\n}\n",
+"row": [
+"yang2018meanfield",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://doi.org/10.48550/arxiv.1802.05438",
+"Mean Field Multi-Agent Reinforcement Learning",
+"International Conference on Machine Learning (ICML) 2018",
+"1.00"
+]
+},
+"lasry2007mfg": {
+"bib": "@article{lasry2007mfg,\n  author = {Lasry, Jean-Michel and Lions, Pierre-Louis},\n  title = {{Mean field games}},\n  year = {2007},\n  doi = {10.1007/s11537-007-0657-8},\n  journal = {Japanese Journal of Mathematics},\n  volume = {2},\n  number = {1},\n  pages = {229--260}\n}\n",
+"row": [
+"lasry2007mfg",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1007/s11537-007-0657-8",
+"Mean field games",
+"Japanese Journal of Mathematics 2007",
+"1.00"
+]
+},
+"huang2007lqg": {
+"bib": "@article{huang2007lqg,\n  author = {Huang, Minyi and Caines, Peter E. and Malhame, Roland P.},\n  title = {{Large-Population Cost-Coupled LQG Problems With Nonuniform Agents: Individual-Mass Behavior and Decentralized $\\varepsilon$-Nash Equilibria}},\n  year = {2007},\n  doi = {10.1109/tac.2007.904450},\n  journal = {IEEE Transactions on Automatic Control},\n  volume = {52},\n  number = {9},\n  pages = {1560--1571}\n}\n",
+"row": [
+"huang2007lqg",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/tac.2007.904450",
+"Large-Population Cost-Coupled LQG Problems With Nonuniform Agents: Individual-Mass Behavior and Decentralized $\\varepsilon$-Nash Equilibria",
+"IEEE Transactions on Automatic Control 2007",
+"0.99"
+]
+},
+"mao2017mec": {
+"bib": "@article{mao2017mec,\n  author = {Mao, Yuyi and You, Changsheng and Zhang, Jun and Huang, Kaibin and Letaief, Khaled B.},\n  title = {{A Survey on Mobile Edge Computing: The Communication Perspective}},\n  year = {2017},\n  doi = {10.1109/comst.2017.2745201},\n  journal = {IEEE Communications Surveys \\& Tutorials},\n  volume = {19},\n  number = {4},\n  pages = {2322--2358}\n}\n",
+"row": [
+"mao2017mec",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/comst.2017.2745201",
+"A Survey on Mobile Edge Computing: The Communication Perspective",
+"IEEE Communications Surveys \\& Tutorials 2017",
+"1.00"
+]
+},
+"foukas2017slicing": {
+"bib": "@article{foukas2017slicing,\n  author = {Foukas, Xenofon and Patounas, Georgios and Elmokashfi, Ahmed and Marina, Mahesh K.},\n  title = {{Network Slicing in 5G: Survey and Challenges}},\n  year = {2017},\n  doi = {10.1109/mcom.2017.1600951},\n  journal = {IEEE Communications Magazine},\n  volume = {55},\n  number = {5},\n  pages = {94--100}\n}\n",
+"row": [
+"foukas2017slicing",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/mcom.2017.1600951",
+"Network Slicing in 5G: Survey and Challenges",
+"IEEE Communications Magazine 2017",
+"1.00"
+]
+},
+"taleb2017mec": {
+"bib": "@article{taleb2017mec,\n  author = {Taleb, Tarik and Samdanis, Konstantinos and Mada, Badr and Flinck, Hannu and Dutta, Sunny and Sabella, Dario},\n  title = {{On Multi-Access Edge Computing: A Survey of the Emerging 5G Network Edge Cloud Architecture and Orchestration}},\n  year = {2017},\n  doi = {10.1109/comst.2017.2705720},\n  journal = {IEEE Communications Surveys \\& Tutorials},\n  volume = {19},\n  number = {3},\n  pages = {1657--1681}\n}\n",
+"row": [
+"taleb2017mec",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/comst.2017.2705720",
+"On Multi-Access Edge Computing: A Survey of the Emerging 5G Network Edge Cloud Architecture and Orchestration",
+"IEEE Communications Surveys \\& Tutorials 2017",
+"1.00"
+]
+},
+"luong2019drl": {
+"bib": "@article{luong2019drl,\n  author = {Luong, Nguyen Cong and Hoang, Dinh Thai and Gong, Shimin and Niyato, Dusit and Wang, Ping and Liang, Ying-Chang and Kim, Dong In},\n  title = {{Applications of Deep Reinforcement Learning in Communications and Networking: A Survey}},\n  year = {2019},\n  doi = {10.1109/comst.2019.2916583},\n  journal = {IEEE Communications Surveys \\& Tutorials},\n  volume = {21},\n  number = {4},\n  pages = {3133--3174}\n}\n",
+"row": [
+"luong2019drl",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/comst.2019.2916583",
+"Applications of Deep Reinforcement Learning in Communications and Networking: A Survey",
+"IEEE Communications Surveys \\& Tutorials 2019",
+"1.00"
+]
+},
+"tan1993iql": {
+"bib": "@incollection{tan1993iql,\n  author = {Tan, Ming},\n  title = {{Multi-Agent Reinforcement Learning: Independent vs. Cooperative Agents}},\n  year = {1993},\n  doi = {10.1016/b978-1-55860-307-3.50049-6},\n  booktitle = {Machine Learning Proceedings 1993},\n  pages = {330--337},\n  publisher = {Elsevier}\n}\n",
+"row": [
+"tan1993iql",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1016/b978-1-55860-307-3.50049-6",
+"Multi-Agent Reinforcement Learning: Independent vs. Cooperative Agents",
+"Machine Learning Proceedings 1993 1993",
+"1.00"
+]
+},
+"watkins1992q": {
+"bib": "@article{watkins1992q,\n  author = {Watkins, Christopher J. C. H. and Dayan, Peter},\n  title = {{Q-learning}},\n  year = {1992},\n  doi = {10.1007/bf00992698},\n  journal = {Machine Learning},\n  volume = {8},\n  number = {3-4},\n  pages = {279--292}\n}\n",
+"row": [
+"watkins1992q",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1007/bf00992698",
+"Q-learning",
+"Machine Learning 1992",
+"1.00"
+]
+},
+"busoniu2008marl": {
+"bib": "@article{busoniu2008marl,\n  author = {Busoniu, Lucian and Babuska, Robert and De Schutter, Bart},\n  title = {{A Comprehensive Survey of Multiagent Reinforcement Learning}},\n  year = {2008},\n  doi = {10.1109/tsmcc.2007.913919},\n  journal = {IEEE Transactions on Systems, Man, and Cybernetics, Part C (Applications and Reviews)},\n  volume = {38},\n  number = {2},\n  pages = {156--172}\n}\n",
+"row": [
+"busoniu2008marl",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/tsmcc.2007.913919",
+"A Comprehensive Survey of Multiagent Reinforcement Learning",
+"IEEE Transactions on Systems, Man, and Cybernetics, Part C (Applications and Reviews) 2008",
+"1.00"
+]
+},
+"rosenthal1973congestion": {
+"bib": "@article{rosenthal1973congestion,\n  author = {Rosenthal, Robert W.},\n  title = {{A class of games possessing pure-strategy Nash equilibria}},\n  year = {1973},\n  doi = {10.1007/bf01737559},\n  journal = {International Journal of Game Theory},\n  volume = {2},\n  number = {1},\n  pages = {65--67}\n}\n",
+"row": [
+"rosenthal1973congestion",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1007/bf01737559",
+"A class of games possessing pure-strategy Nash equilibria",
+"International Journal of Game Theory 1973",
+"1.00"
+]
+},
+"mitzenmacher2001two": {
+"bib": "@article{mitzenmacher2001two,\n  author = {Mitzenmacher, M.},\n  title = {{The power of two choices in randomized load balancing}},\n  year = {2001},\n  doi = {10.1109/71.963420},\n  journal = {IEEE Transactions on Parallel and Distributed Systems},\n  volume = {12},\n  number = {10},\n  pages = {1094--1104}\n}\n",
+"row": [
+"mitzenmacher2001two",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/71.963420",
+"The power of two choices in randomized load balancing",
+"IEEE Transactions on Parallel and Distributed Systems 2001",
+"1.00"
+]
+},
+"li2018slicing": {
+"bib": "@article{li2018slicing,\n  author = {Li, Rongpeng and Zhao, Zhifeng and Sun, Qi and I, Chih-Lin and Yang, Chenyang and Chen, Xianfu and Zhao, Minjian and Zhang, Honggang},\n  title = {{Deep Reinforcement Learning for Resource Management in Network Slicing}},\n  year = {2018},\n  doi = {10.1109/access.2018.2881964},\n  journal = {IEEE Access},\n  volume = {6},\n  pages = {74429--74441}\n}\n",
+"row": [
+"li2018slicing",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/access.2018.2881964",
+"Deep Reinforcement Learning for Resource Management in Network Slicing",
+"IEEE Access 2018",
+"1.00"
+]
+},
+"chen2016offloading": {
+"bib": "@article{chen2016offloading,\n  author = {Chen, Xu and Jiao, Lei and Li, Wenzhong and Fu, Xiaoming},\n  title = {{Efficient Multi-User Computation Offloading for Mobile-Edge Cloud Computing}},\n  year = {2016},\n  doi = {10.1109/tnet.2015.2487344},\n  journal = {IEEE/ACM Transactions on Networking},\n  volume = {24},\n  number = {5},\n  pages = {2795--2808}\n}\n",
+"row": [
+"chen2016offloading",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/tnet.2015.2487344",
+"Efficient Multi-User Computation Offloading for Mobile-Edge Cloud Computing",
+"IEEE/ACM Transactions on Networking 2016",
+"1.00"
+]
+},
+"zhang2013energy": {
+"bib": "@article{zhang2013energy,\n  author = {Zhang, Weiwen and Wen, Yonggang and Guan, Kyle and Kilper, Dan and Luo, Haiyun and Wu, Dapeng Oliver},\n  title = {{Energy-Optimal Mobile Cloud Computing under Stochastic Wireless Channel}},\n  year = {2013},\n  doi = {10.1109/twc.2013.072513.121842},\n  journal = {IEEE Transactions on Wireless Communications},\n  volume = {12},\n  number = {9},\n  pages = {4569--4581}\n}\n",
+"row": [
+"zhang2013energy",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/twc.2013.072513.121842",
+"Energy-Optimal Mobile Cloud Computing under Stochastic Wireless Channel",
+"IEEE Transactions on Wireless Communications 2013",
+"1.00"
+]
+},
+"henderson2018matters": {
+"bib": "@article{henderson2018matters,\n  author = {Henderson, Peter and Islam, Riashat and Bachman, Philip and Pineau, Joelle and Precup, Doina and Meger, David},\n  title = {{Deep Reinforcement Learning That Matters}},\n  year = {2018},\n  doi = {10.1609/aaai.v32i1.11694},\n  journal = {Proceedings of the AAAI Conference on Artificial Intelligence},\n  volume = {32},\n  number = {1}\n}\n",
+"row": [
+"henderson2018matters",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1609/aaai.v32i1.11694",
+"Deep Reinforcement Learning That Matters",
+"Proceedings of the AAAI Conference on Artificial Intelligence 2018",
+"1.00"
+]
+},
+"rost2017slicing": {
+"bib": "@article{rost2017slicing,\n  author = {Rost, Peter and Mannweiler, Christian and Michalopoulos, Diomidis S. and Sartori, Cinzia and Sciancalepore, Vincenzo and Sastry, Nishanth and Holland, Oliver and Tayade, Shreya and Han, Bin and Bega, Dario and Aziz, Danish and Bakker, Hajo},\n  title = {{Network Slicing to Enable Scalability and Flexibility in 5G Mobile Networks}},\n  year = {2017},\n  doi = {10.1109/mcom.2017.1600920},\n  journal = {IEEE Communications Magazine},\n  volume = {55},\n  number = {5},\n  pages = {72--79}\n}\n",
+"row": [
+"rost2017slicing",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/mcom.2017.1600920",
+"Network Slicing to Enable Scalability and Flexibility in 5G Mobile Networks",
+"IEEE Communications Magazine 2017",
+"1.00"
+]
+},
+"afolabi2018slicing": {
+"bib": "@article{afolabi2018slicing,\n  author = {Afolabi, Ibrahim and Taleb, Tarik and Samdanis, Konstantinos and Ksentini, Adlen and Flinck, Hannu},\n  title = {{Network Slicing and Softwarization: A Survey on Principles, Enabling Technologies, and Solutions}},\n  year = {2018},\n  doi = {10.1109/comst.2018.2815638},\n  journal = {IEEE Communications Surveys \\& Tutorials},\n  volume = {20},\n  number = {3},\n  pages = {2429--2453}\n}\n",
+"row": [
+"afolabi2018slicing",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/comst.2018.2815638",
+"Network Slicing and Softwarization: A Survey on Principles, Enabling Technologies, and Solutions",
+"IEEE Communications Surveys \\& Tutorials 2018",
+"1.00"
+]
+},
+"hernandezleal2019marl": {
+"bib": "@article{hernandezleal2019marl,\n  author = {Hernandez-Leal, Pablo and Kartal, Bilal and Taylor, Matthew E.},\n  title = {{A survey and critique of multiagent deep reinforcement learning}},\n  year = {2019},\n  doi = {10.1007/s10458-019-09421-1},\n  journal = {Autonomous Agents and Multi-Agent Systems},\n  volume = {33},\n  number = {6},\n  pages = {750--797}\n}\n",
+"row": [
+"hernandezleal2019marl",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1007/s10458-019-09421-1",
+"A survey and critique of multiagent deep reinforcement learning",
+"Autonomous Agents and Multi-Agent Systems 2019",
+"1.00"
+]
+},
+"lowe2017maddpg": {
+"bib": "@inproceedings{lowe2017maddpg,\n  author = {Ryan Lowe and Yi Wu and Aviv Tamar and Jean Harb and Pieter Abbeel and Igor Mordatch},\n  title = {{Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments}},\n  year = {2017},\n  doi = {10.48550/arxiv.1706.02275},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)}\n}\n",
+"row": [
+"lowe2017maddpg",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://doi.org/10.48550/arxiv.1706.02275",
+"Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments",
+"Advances in Neural Information Processing Systems (NeurIPS) 2017",
+"1.00"
+]
+},
+"wilcoxon1945": {
+"bib": "@article{wilcoxon1945,\n  author = {Wilcoxon, Frank},\n  title = {{Individual Comparisons by Ranking Methods}},\n  year = {1945},\n  doi = {10.2307/3001968},\n  journal = {Biometrics Bulletin},\n  volume = {1},\n  number = {6},\n  pages = {80}\n}\n",
+"row": [
+"wilcoxon1945",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.2307/3001968",
+"Individual Comparisons by Ranking Methods",
+"Biometrics Bulletin 1945",
+"1.00"
+]
+},
+"holm1979": {
+"bib": "@article{holm1979,\n  author = {Sture Holm},\n  title = {{A Simple Sequentially Rejective Multiple Test Procedure}},\n  year = {1979},\n  doi = {10.2307/4615733},\n  journal = {Scandinavian Journal of Statistics},\n  volume = {6},\n  pages = {65--70}\n}\n",
+"row": [
+"holm1979",
+"VERIFIED",
+"OpenAlex",
+"https://doi.org/10.2307/4615733",
+"A Simple Sequentially Rejective Multiple Test Procedure",
+"Scandinavian Journal of Statistics 1979",
+"1.00"
+]
+},
+"kleinrock1975": {
+"bib": "@inproceedings{kleinrock1975,\n  author = {Leonard Kleinrock},\n  title = {{Queueing Systems. Volume 1: Theory}},\n  year = {1975},\n  booktitle = {Wiley},\n  url = {https://www.bookdepository.com/Queueing-Systems---Theory-Volume-1-Leonard-Kleinrock/9788126546039}\n}\n",
+"row": [
+"kleinrock1975",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://www.bookdepository.com/Queueing-Systems---Theory-Volume-1-Leonard-Kleinrock/9788126546039",
+"Queueing Systems. Volume 1: Theory",
+"Wiley 1975",
+"1.00"
+]
+},
+"mitzenmacher2000old": {
+"bib": "@article{mitzenmacher2000old,\n  author = {Mitzenmacher, M.},\n  title = {{How useful is old information?}},\n  year = {2000},\n  doi = {10.1109/71.824633},\n  journal = {IEEE Transactions on Parallel and Distributed Systems},\n  volume = {11},\n  number = {1},\n  pages = {6--20}\n}\n",
+"row": [
+"mitzenmacher2000old",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/71.824633",
+"How useful is old information?",
+"IEEE Transactions on Parallel and Distributed Systems 2000",
+"1.00"
+]
+}
+}

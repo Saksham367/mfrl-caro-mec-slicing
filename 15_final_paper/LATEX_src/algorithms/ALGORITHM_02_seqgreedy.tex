@@ -1,0 +1,20 @@
+% Implemented in 10_CODE/experiments/mec_sim.py (policy_actions: seqgreedy, seqgreedy_prio, twochoice)
+\begin{algorithm}[t]
+\caption{Non-learning reference policies: centralised sequential greedy and two-choice assignment}
+\label{alg:greedy}
+\begin{algorithmic}[1]
+\Require current demand levels $m_i$; server capacities $F_j$, rates $R_j$; previous-epoch utilisations $\rho_j$
+\Statex \textbf{Sequential greedy (central)}
+\State $\lambda_i\gets m_i\bar\lambda_{k(i)}$; \quad $u^{\mathrm{cpu}}_j,u^{\mathrm{net}}_j\gets 0$
+\State order slices by decreasing $\lambda_iC_i$ \Comment{URLLC-first variant: URLLC slices first, then by $\lambda_iC_i$}
+\For{each slice $i$ in that order}
+  \State $j^\star\gets\arg\min_j T_{ij}$ evaluated with $u^{\mathrm{cpu}}_j+\lambda_iC_i/F_j$ and $u^{\mathrm{net}}_j+\lambda_iD_i/R_j$
+  \State assign $i\to j^\star$; update $u^{\mathrm{cpu}}_{j^\star}$, $u^{\mathrm{net}}_{j^\star}$
+\EndFor
+\Statex \textbf{Two-choice (decentralised, post hoc)}
+\For{each slice $i$ simultaneously}
+  \State draw two servers $j_1,j_2$ uniformly at random; predict $\hat T_{ij_1},\hat T_{ij_2}$ from $\rho$ of the previous epoch
+  \State assign $i$ to the server with the smaller predicted latency
+\EndFor
+\end{algorithmic}
+\end{algorithm}

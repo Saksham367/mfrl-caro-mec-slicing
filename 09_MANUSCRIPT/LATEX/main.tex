@@ -1,0 +1,186 @@
+\documentclass[preprint,12pt]{elsarticle}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+\usepackage{lineno}
+\usepackage{xurl}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\biboptions{sort&compress}
+\journal{Computer Communications}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Does mean-field reinforcement learning improve edge-server selection for network slices? A reproducible benchmark against simple and centralised baselines}
+
+\author[aff1]{[Author 1]\corref{cor1}}
+\ead{[email]}
+\author[aff1]{[Author 2]}
+\cortext[cor1]{Corresponding author.}
+\affiliation[aff1]{organization={[Affiliation]},
+            city={[City]},
+            country={[Country]}}
+
+\begin{abstract}
+Mean-field multi-agent reinforcement learning has been proposed for orchestrating resources among many network slices in multi-access edge computing (MEC), on the grounds that conditioning each agent on aggregate system behaviour improves scalability and stability. We tested this claim in an open simulator of 10 heterogeneous MEC servers shared by 50--300 URLLC, eMBB and mMTC slices with Markov-modulated Poisson demand and queueing delay. A mean-field Q-learning orchestrator (MF-Q, conditioning each slice's server choice on the previous-epoch load of every server) was compared with independent Q-learning (IQL), static nearest-server and random assignment, a simultaneous least-latency heuristic and a centralised sequential greedy assignment, on ten network instances per size with identical evaluation randomness. MF-Q never outperformed IQL: their SLA violation rates were 0.144 vs 0.106 at 100 slices and 0.355 vs 0.353 at 300 slices. Both learners protected URLLC slices under heavy load (URLLC violation 0.130 for MF-Q vs 0.610 for static assignment at 300 slices; Holm-adjusted $p=0.010$) but at the cost of higher mean latency than random assignment (446 vs 277 ms). The centralised greedy assignment had the lowest latency at every size and kept the SLA violation rate at or below 0.008 up to 200 slices. Simultaneous greedy decisions on stale load information caused herding and the worst SLA performance. A larger learning rate or five times more training did not make MF-Q better than IQL. Load-aware learned orchestration should be benchmarked against simple and centralised assignment before claims of scalability benefits are made.
+\end{abstract}
+
+\begin{keyword}
+multi-access edge computing \sep network slicing \sep mean-field reinforcement learning \sep multi-agent reinforcement learning \sep resource orchestration \sep benchmarking
+\end{keyword}
+
+\end{frontmatter}
+
+%LATEXONLY-BEGIN
+\linenumbers
+%LATEXONLY-END
+
+\section{Introduction}\label{sec:intro}
+
+Network slicing allows one physical infrastructure to host logically isolated networks with different service requirements \cite{foukas2017slicing,rost2017slicing,afolabi2018slicing}, and multi-access edge computing (MEC) brings computation close to users to meet tight latency budgets \cite{mao2017mec,taleb2017mec}. Deciding which edge server serves which slice is a dynamic resource-allocation problem whose difficulty grows with the number of slices and with the heterogeneity of their demands. The three service classes of the IMT-2020 vision---ultra-reliable low-latency communication (URLLC), enhanced mobile broadband (eMBB) and massive machine-type communication (mMTC)---differ by orders of magnitude in latency budget, data volume and computation.
+
+Reinforcement learning (RL) has been widely proposed for such problems \cite{luong2019drl,li2018slicing}. Treating each slice as an agent leads to multi-agent RL (MARL), whose joint action space grows exponentially with the number of agents and whose independent learners face a non-stationary environment \cite{busoniu2008marl,hernandezleal2019marl,tan1993iql}. Mean-field RL addresses this by letting each agent interact with the average effect of the others rather than with each individually \cite{yang2018meanfield}, building on mean-field game theory \cite{lasry2007mfg,huang2007lqg}. Edge-server selection is a congestion game \cite{rosenthal1973congestion}, in which an agent's cost depends on others only through server loads, so a mean-field formulation is natural. The source draft of this paper proposed such a framework (``MFRL-CARO'') and reported, without data or code, that it reduced latency, energy and SLA violations relative to static and RL baselines.
+
+Claims of this kind are rarely tested against strong non-learning baselines, and RL results are known to be sensitive to implementation, hyperparameters and seeds \cite{henderson2018matters}. Load-balancing theory also warns that decisions based on stale load information can cause herding, in which many users move simultaneously to the server that looked least loaded \cite{mitzenmacher2000old,mitzenmacher2001two}. We therefore asked three questions. (i) Does conditioning on the mean field (server loads) improve on independent Q-learning? (ii) How do learned policies compare with static, random, myopic and centralised assignment as the number of slices grows? (iii) Are conclusions robust to the learning rate and training budget? All code, configurations and raw results are released so that the benchmark can be extended.
+
+\section{Related work}\label{sec:related}
+
+\emph{Slicing and edge orchestration.} Network slicing partitions shared radio, transport and computing resources into logical networks with service-specific guarantees; surveys describe the architectural options and the resulting allocation problems \cite{foukas2017slicing,rost2017slicing,afolabi2018slicing}. MEC places computation at the network edge. Its resource-management problems—offloading decisions, server selection and joint radio--compute allocation—have been formulated as convex programmes, heuristics and games \cite{mao2017mec,taleb2017mec}. A useful observation from the game-theoretic literature is that multi-user offloading is a congestion game with a pure-strategy Nash equilibrium, which simple distributed best-response updates can reach when users update one at a time \cite{chen2016offloading,rosenthal1973congestion}.
+
+\emph{Reinforcement learning for resource management.} Deep RL has been applied to many networking problems, including slicing and edge resource allocation \cite{luong2019drl,li2018slicing}. Most studies compare the learned policy with static or rule-based allocation; comparisons with strong optimisation baselines and reports of variability across seeds and network instances are less common, although RL results are known to be sensitive to both \cite{henderson2018matters}.
+
+\emph{Multi-agent and mean-field RL.} When many decision makers act simultaneously, each independent learner faces a non-stationary environment, and convergence guarantees of single-agent RL no longer hold \cite{tan1993iql,busoniu2008marl,hernandezleal2019marl}. Centralised-training, decentralised-execution methods such as MADDPG address non-stationarity with a centralised critic \cite{lowe2017maddpg}. Mean-field RL approximates the interaction of an agent with all others by its interaction with their mean action, so that the input of each agent's value function does not grow with the number of agents \cite{yang2018meanfield}. The idea derives from mean-field game theory, in which a large population of agents responds to the population distribution rather than to individuals \cite{lasry2007mfg,huang2007lqg}.
+
+\emph{Load balancing with stale information.} In distributed load balancing, decisions based on outdated load reports can cause herding: many clients simultaneously join the server that appeared least loaded, which then becomes overloaded. Randomised policies, such as choosing the better of two random servers, are far more robust to stale information than choosing the apparent best \cite{mitzenmacher2000old,mitzenmacher2001two}. This literature predicts that conditioning many simultaneous decisions on a shared, delayed summary of the system—which is what a mean-field state provides—may synchronise rather than coordinate the agents. To our knowledge, mean-field RL for edge orchestration has not been evaluated against this failure mode or against centralised assignment.
+
+\section{System model}\label{sec:model}
+
+Fig.~\ref{fig:system} summarises the simulated system; Table~\ref{tab:params} lists all parameters.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_system.pdf}
+\caption{Simulated MEC slicing system and compared policies. In every 1-s decision epoch each slice selects one MEC server for its tasks; latency, energy and SLA violations follow from the resulting server loads.}\label{fig:system}
+\end{figure}
+
+\begin{table}[t]
+\caption{Simulation parameters.}\label{tab:params}
+\input{tables/table1_params.tex}
+\end{table}
+
+\emph{Infrastructure and slices.} Ten MEC servers are placed uniformly in a 1~km $\times$ 1~km area, with CPU capacities $F_j$ drawn from 5--20~GHz and access bandwidths from 10--100~MHz (spectral efficiency 5~bit/s/Hz, giving rates $R_j$); these ranges follow the source draft. $N\in\{50,100,200,300\}$ slices are placed uniformly; 20\% are URLLC, 30\% eMBB and 50\% mMTC. In each epoch, slice $i$ generates a Poisson number of tasks with rate $\lambda_i(t)=m_i(t)\,\bar\lambda_{k(i)}$, where $\bar\lambda_k$ is the type rate and the demand level $m_i(t)\in\{0.5,1,1.5\}$ follows a Markov chain. Each task carries $D_i$ bits and requires $C_i$ CPU cycles.
+
+\emph{Latency.} With $\rho^{\mathrm{cpu}}_j=\sum_{i\to j}\lambda_iC_i/F_j$ and $\rho^{\mathrm{net}}_j=\sum_{i\to j}\lambda_iD_i/R_j$ the utilisations of server $j$ (capped at 0.99; utilisations $\ge 1$ are recorded as overload), the latency of slice $i$ on server $j$ follows an M/M/1-type approximation \cite{kleinrock1975}:
+\begin{equation}
+T_{ij}=\frac{D_i}{R_j\,(1-\rho^{\mathrm{net}}_j)}+\tau_{ij}+\frac{C_i/F_j}{1-\rho^{\mathrm{cpu}}_j},\label{eq:lat}
+\end{equation}
+with propagation and backhaul delay $\tau_{ij}=0.5$~ms $+\,2$~ms/km. A task violates its service-level agreement (SLA) if $T_{ij}>L^{\max}_{k(i)}$ (10, 100 and 1000~ms for URLLC, eMBB and mMTC).
+
+\emph{Energy.} Each task consumes $E_{ij}=\kappa f_j^2C_i$ on server $j$ (dynamic-voltage-and-frequency-scaling model, $\kappa=10^{-28}$) \cite{zhang2013energy}, so faster servers are quicker but more energy-hungry per cycle.
+
+\emph{Reward.} Following the source draft, each slice receives
+\begin{equation}
+r_i=-\min\!\left(\frac{T_i}{L^{\max}_i},5\right)-0.2\,\frac{E_i}{E^{\mathrm{ref}}_i}-\mathbb{1}\!\left[T_i>L^{\max}_i\right],\label{eq:reward}
+\end{equation}
+with $E^{\mathrm{ref}}_i$ the energy of its task on a 12.5-GHz server. The draft's utilisation bonus was omitted because total utilisation is fixed by the offered load and does not depend on the assignment; load balance is reported separately.
+
+\section{Compared policies}\label{sec:policies}
+
+\begin{itemize}
+\item \textbf{Static}: each slice always uses its nearest server.
+\item \textbf{Random}: a uniformly random server each epoch.
+\item \textbf{Greedy (simultaneous)}: each slice selects the server with the lowest latency predicted from the loads of the previous epoch; all slices decide at the same time. This is a context-aware heuristic without learning.
+\item \textbf{Sequential greedy (central)}: a centralised controller with full knowledge of current demand assigns slices one by one, in decreasing order of expected CPU demand, to the server minimising \eqref{eq:lat} given the slices already placed. It serves as a strong reference.
+\item \textbf{Independent Q-learning (IQL)} \cite{watkins1992q,tan1993iql}: tabular Q-learning with the action ``choose server $j$'' and the state ``own demand level''; parameters are shared among slices of the same type.
+\item \textbf{Mean-field Q-learning (MF-Q, MFRL-CARO)} \cite{yang2018meanfield}: as IQL, but the value of action $j$ is also conditioned on the discretised load of server $j$ in the previous epoch, $Q[k,m,j,b_j]$, where the load bins $b_j$ summarise the empirical distribution of all agents' actions (the mean field). This implements the draft's augmented state $S_i(t)=(s_i(t),\mu(t))$ in a form that remains tabular.
+\end{itemize}
+Both learners used the draft's settings: temporal-difference updates with learning rate 0.01 and discount 0.9, 200 training episodes of 100 epochs, and $\epsilon$-greedy exploration decaying linearly from 1.0 to 0.05.
+
+\section{Experimental protocol}\label{sec:protocol}
+
+For each $N$, ten network instances (seeds) were generated; all policies saw the same instance. After training, every policy was evaluated on the same 20 episodes, drawn from a separate random stream, with $\epsilon=0$; the first five epochs of each episode were discarded. Metrics were the task-weighted SLA violation rate (primary), task-weighted mean latency, URLLC violation rate and 95th-percentile latency, server energy, overload rate and decision time. MF-Q was compared with each of the five other policies in paired fashion over the ten instances with the two-sided Wilcoxon signed-rank test \cite{wilcoxon1945}, Holm-adjusted over the five comparisons within each metric and $N$ \cite{holm1979}. A post hoc sensitivity analysis varied the learning rate (0.01, 0.1) and training budget (200, 1000 episodes) for IQL and MF-Q at $N=100$ and 300.
+
+\section{Results}\label{sec:results}
+
+\subsection{Scaling with the number of slices}
+
+Fig.~\ref{fig:scaling} and Table~\ref{tab:results} summarise the results. As load grew from 50 to 300 slices, SLA violation rates rose for all policies. The centralised sequential greedy assignment was best on every latency metric: its mean latency was 6--13~ms up to 200 slices and its SLA violation rate at most 0.008, against 0.004--0.321 for the learners. At 300 slices, where offered load approaches total capacity, its advantage in violation rate disappeared (0.347) but its mean latency (117~ms) remained less than half that of any other policy.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_scaling.pdf}
+\caption{Performance versus number of slices (mean over 10 network instances with 95\% confidence band). Latency is on a logarithmic scale. Colours follow a fixed order and markers differ by policy.}\label{fig:scaling}
+\end{figure}
+
+\begin{table*}[t]
+\caption{Performance at 100 and 300 slices.}\label{tab:results}
+\input{tables/table2_results.tex}
+\end{table*}
+
+The simultaneous greedy heuristic was the worst policy for SLA violations at every size (0.47--0.53 from 100 slices on). Because all slices reacted to the same stale load picture, the server that looked least loaded in one epoch was overloaded in the next, a herding effect predicted by load-balancing theory \cite{mitzenmacher2000old}.
+
+\subsection{Mean-field versus independent learning}
+
+MF-Q did not improve on IQL at any size (Table~\ref{tab:compare}). Its SLA violation rate was higher at 50 slices (+0.051; IQL better in all 10 instances; $p_\mathrm{Holm}=0.010$) and 100 slices (+0.038; $p_\mathrm{Holm}=0.074$) and indistinguishable at 200 and 300 slices (+0.038 and +0.002). Mean latency and URLLC violation rates followed the same pattern. Energy did not differ between the two learners.
+
+\begin{table*}[t]
+\caption{Paired comparisons of MF-Q (MFRL-CARO) with the other policies.}\label{tab:compare}
+\input{tables/table3_compare.tex}
+\end{table*}
+
+\subsection{What the learners learned}
+
+Both learners protected URLLC slices under load. At 300 slices, the URLLC violation rate was 0.130 for MF-Q and 0.149 for IQL, compared with 0.610 for static assignment, 0.516 for random assignment and 0.464 for the centralised greedy (MF-Q vs static: $-0.480$, 10/10 instances, $p_\mathrm{Holm}=0.010$). They achieved this by concentrating URLLC tasks on fast servers, at the expense of other slices: their mean latency at 300 slices (446 and 436~ms) exceeded that of random assignment (277~ms; MF-Q vs random $+168$~ms, $p_\mathrm{Holm}=0.018$) and their overload rates were 0.21--0.23. The training curves (Fig.~\ref{fig:learning}) show no advantage in convergence speed or stability for MF-Q. At 100 slices the mean training reward of both learners first rose and then declined as exploration decreased, consistent with greedy learners converging on the same servers.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_learning.pdf}
+\caption{Training curves: mean reward per slice-epoch during training (exploration included), averaged over 10 network instances with 95\% confidence band (5-episode moving average).}\label{fig:learning}
+\end{figure}
+
+\subsection{Sensitivity and cost}
+
+With five times more training, IQL improved (SLA violation 0.077 at 100 slices and 0.291 at 300 slices; URLLC violation 0.003 at 300 slices), whereas MF-Q did not (0.107 and 0.360). A tenfold larger learning rate worsened both learners (Supplementary Table~S1, Fig.~S1). In no setting did MF-Q outperform IQL. Decision time per epoch was below 1~ms for all decentralised policies and grew linearly with $N$ for the centralised greedy (18~ms at 300 slices), which remains far below the 1-s decision epoch.
+
+\section{Discussion}\label{sec:discussion}
+
+In this benchmark, conditioning on the mean field did not make learned orchestration better, faster or more stable, and neither learner approached a simple centralised assignment. Three observations explain why.
+
+First, the mean field here is a stale, coarse summary of the system. MF-Q conditions on the server loads of the previous epoch, which every agent sees identically. When many agents act greedily on the same information, they make correlated choices; the extra information that is supposed to help coordination instead synchronises the agents---the same mechanism that made the simultaneous greedy heuristic the worst policy. Theory on load balancing with old information predicts precisely this behaviour and suggests randomisation (for example choosing the better of two random servers) as a remedy \cite{mitzenmacher2000old,mitzenmacher2001two}. Mean-field RL as originally formulated \cite{yang2018meanfield} conditions on neighbours' mean action and was developed for settings where agents update over many interactions; in a congestion game with simultaneous moves it does not by itself break symmetry.
+
+Second, a larger state space slows learning. With four load bins per server, MF-Q has four times as many Q-values per slice type as IQL; with the draft's learning rate and budget, many were rarely visited. More training helped IQL but not MF-Q, so the bottleneck is not only the budget.
+
+Third, the problem is easy for centralised optimisation. Sequential greedy assignment with current demand is cheap (milliseconds for 300 slices) and was far better than any learner. Where a central orchestrator exists---as in standard MEC and slicing architectures \cite{taleb2017mec,afolabi2018slicing}---distributed learning must justify itself by robustness to missing information or by scale beyond what we tested, not by average performance. Game-theoretic offloading algorithms that converge to equilibria with provable properties are another strong alternative \cite{chen2016offloading}.
+
+The one consistent benefit of learning was protection of URLLC slices under heavy load. The learners discovered from the reward that violating a 10-ms budget is costly and moved URLLC tasks to fast servers. This prioritisation could equally be encoded in the centralised assignment (for example by assigning URLLC slices first or reserving capacity), which we did not do in order to keep that baseline simple.
+
+\emph{Limitations.} The simulator abstracts queueing as M/M/1-type delay, ignores mobility, migration costs and wireless channel variation, and assigns each slice to one server per epoch; the source draft's broader framework (SDN routing, VNF placement and admission control) was not modelled. Learners were tabular with shared parameters per slice type; deep or actor-critic MARL \cite{lowe2017maddpg} with richer state might behave differently, although the herding mechanism would remain. The sensitivity analysis was post hoc and limited to two hyperparameters. Results are from ten network instances per size; confidence intervals are wide for some metrics. Because the draft provided no implementation, MF-Q is our interpretation of its formulation; we release the code so that alternatives can be tested on the same benchmark.
+
+\section{Conclusion}\label{sec:conclusion}
+
+A mean-field Q-learning orchestrator for MEC slicing, implemented as described in its source draft, did not outperform independent Q-learning and was clearly inferior to a centralised greedy assignment in latency and SLA violations; the claimed benefits were not reproduced. Learned policies did protect latency-critical slices, and simultaneous decisions on shared stale information caused herding. Future work on learning-based orchestration should compare against centralised and randomised baselines, report variability across network instances and release code.
+
+\section*{Data and code availability}
+The simulator, experiment scripts, raw per-run results and the scripts that generate every table and figure are available at \url{https://github.com/Saksham367/mfrl-caro-mec-slicing}. No external data were used.
+
+\section*{CRediT authorship contribution statement}
+[To be completed by the authors.]
+
+\section*{Declaration of competing interest}
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper. [Authors to confirm.]
+
+\section*{Funding}
+[To be completed by the authors.]
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+During the preparation of this work the authors used an AI assistant (Claude, Anthropic) to help write simulation code and draft and edit the text. After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article. [Authors to edit to reflect actual use.]
+
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+
+\end{document}

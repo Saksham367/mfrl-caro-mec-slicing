@@ -1,0 +1,49 @@
+This is BibTeX, Version 0.99e (TeX Live 2026)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+The style file: elsarticle-num.bst
+Database file #1: references.bib
+Warning--empty pages in yang2018meanfield
+Warning--empty pages in lowe2017maddpg
+You've used 24 entries,
+            2952 wiz_defined-function locations,
+            834 strings with 10140 characters,
+and the built_in function-call counts, 8322 in all, are:
+= -- 811
+> -- 309
+< -- 1
++ -- 119
+- -- 95
+* -- 732
+:= -- 1149
+add.period$ -- 47
+call.type$ -- 24
+change.case$ -- 23
+chr.to.int$ -- 0
+cite$ -- 26
+duplicate$ -- 204
+empty$ -- 877
+format.name$ -- 112
+if$ -- 2069
+int.to.chr$ -- 0
+int.to.str$ -- 24
+missing$ -- 25
+newline$ -- 103
+num.names$ -- 24
+pop$ -- 117
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 498
+stack$ -- 0
+substring$ -- 518
+swap$ -- 75
+text.length$ -- 1
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 2
+while$ -- 64
+width$ -- 26
+write$ -- 246
+(There were 2 warnings)

@@ -1,0 +1,20 @@
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lp{8.3cm}@{}}
+\toprule
+Parameter & Value \\
+\midrule
+MEC servers & 10; CPU $F_j\sim U(5,20)$ GHz; bandwidth $B_j\sim U(10,100)$ MHz at 5 bit/s/Hz \\
+Area; propagation & 1 km $\times$ 1 km; 0.5 ms + 2 ms/km \\
+Slices & $N\in\{50,100,200,300\}$; URLLC 20\%, eMBB 30\%, mMTC 50\% \\
+URLLC / eMBB / mMTC rate & 20 / 10 / 5 tasks/s (times demand level 0.5, 1 or 1.5) \\
+Task input $D$ & 0.05 / 1 / 0.01 Mbit \\
+Task CPU $C$ & 0.01 / 0.1 / 0.005 Gcycles \\
+Latency budget & 10 / 100 / 1000 ms \\
+Energy & $\kappa f_j^2 C$, $\kappa=10^{-28}$ \\
+Decision epoch; episode & 1 s; 100 epochs (first 5 not evaluated) \\
+Reward & $-\min(T/L_{\max},5)-0.2\,E/E_{\mathrm{ref}}-\mathbb{1}[T>L_{\max}]$ \\
+Learning (IQL, MF-Q) & tabular TD(0), learning rate 0.01, discount 0.9, 200 episodes, $\epsilon$ 1.0$\rightarrow$0.05 \\
+MF-Q mean field & load bin of each server in the previous epoch: $<$0.3, 0.3--0.6, 0.6--0.85, $\ge$0.85 \\
+Evaluation & 20 episodes, $\epsilon=0$, identical random stream for all policies; 10 network instances (seeds) \\
+\bottomrule
+\end{tabular*}

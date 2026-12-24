@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="406.08pt" height="187.272pt" viewBox="0 0 406.08 187.272" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-08T21:07:46.892014</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.272 
+L 406.08 187.272 
+L 406.08 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 10.59696 87.049728 
+L 126.30384 87.049728 
+Q 134.33904 87.049728 134.33904 83.390688 
+L 134.33904 23.382432 
+Q 134.33904 19.723392 126.30384 19.723392 
+L 10.59696 19.723392 
+Q 2.56176 19.723392 2.56176 23.382432 
+L 2.56176 83.390688 
+Q 2.56176 87.049728 10.59696 87.049728 
+z
+" clip-path="url(#p3060b7d202)" style="fill: #eef4fc; stroke: #2a78d6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 279.77616 87.049728 
+L 395.48304 87.049728 
+Q 403.51824 87.049728 403.51824 83.390688 
+L 403.51824 23.382432 
+Q 403.51824 19.723392 395.48304 19.723392 
+L 279.77616 19.723392 
+Q 271.74096 19.723392 271.74096 23.382432 
+L 271.74096 83.390688 
+Q 271.74096 87.049728 279.77616 87.049728 
+z
+" clip-path="url(#p3060b7d202)" style="fill: #eef4fc; stroke: #2a78d6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 157.23936 87.049728 
+L 248.84064 87.049728 
+Q 256.87584 87.049728 256.87584 83.390688 
+L 256.87584 23.382432 
+Q 256.87584 19.723392 248.84064 19.723392 
+L 157.23936 19.723392 
+Q 149.20416 19.723392 149.20416 23.382432 
+L 149.20416 83.390688 
+Q 149.20416 87.049728 157.23936 87.049728 
+z
+" clip-path="url(#p3060b7d202)" style="fill: #fdf0ea; stroke: #eb6834; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 12.60576 171.207648 
+L 393.47424 171.207648 
+Q 401.50944 171.207648 401.50944 167.548608 
+L 401.50944 129.494592 
+Q 401.50944 125.835552 393.47424 125.835552 
+L 12.60576 125.835552 
+Q 4.57056 125.835552 4.57056 129.494592 
+L 4.57056 167.548608 
+Q 4.57056 171.207648 12.60576 171.207648 
+z
+" clip-path="url(#p3060b7d202)" style="fill: #f3f3f1; stroke: #52514e; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 133.733948 53.38656 
+Q 141.774348 53.38656 148.808518 53.38656 
+" clip-path="url(#p3060b7d202)" style="fill: none; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 145.608518 51.78656 
+L 148.808518 53.38656 
+L 145.608518 54.98656 
+z
+" clip-path="url(#p3060b7d202)" style="fill: #52514e; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 256.270748 53.38656 
+Q 264.311148 53.38656 271.345318 53.38656 
+" clip-path="url(#p3060b7d202)" style="fill: none; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 268.145318 51.78656 
+L 271.345318 53.38656 
+L 268.145318 54.98656 
+z
+" clip-path="url(#p3060b7d202)" style="fill: #52514e; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 336.672588 86.604117 
+Q 270.335476 106.442438 204.962409 125.992458 
+" clip-path="url(#p3060b7d202)" style="fill: none; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 208.486675 126.608529 
+L 204.962409 125.992458 
+L 207.569826 123.542687 
+z
+" clip-path="url(#p3060b7d202)" style="fill: #52514e; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 203.04 87.315312 
+Q 203.04 106.440623 203.04 124.559704 
+" clip-path="url(#p3060b7d202)" style="fill: none; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 204.64 121.359704 
+L 203.04 124.559704 
+L 201.44 121.359704 
+z
+" clip-path="url(#p3060b7d202)" style="fill: #52514e; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(43.04415 40.270466)">N slices (50-300)</text>
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(9.359775 47.834685)">URLLC 20 % / eMBB 30 % / mMTC 50 %</text>
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(36.190556 55.623435)">Markov demand level</text>
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(37.89915 63.123435)">Poisson task arrivals</text>
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(18.579619 70.042185)">(D bits, C cycles, latency budget)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(314.266631 44.320466)">10 MEC servers</text>
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(285.691631 51.514373)">CPU 5-20 GHz, access 10-100 MHz</text>
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(295.456631 58.792185)">M/M/1 compute + link delay</text>
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(298.730381 66.292185)">DVFS energy kappa f^2 C</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(168.736125 46.762935)">Orchestration policy</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(155.51225 55.262935)">(every 1 s epoch, each slice</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(166.295562 64.021654)">selects a MEC server)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(29.521813 143.001225)">Policies: static nearest server | random | greedy (simultaneous best response) | sequential greedy (central, full information)</text>
+    <text style="font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(24.350563 150.001225)">independent Q-learning (state: own demand) | mean-field Q-learning = MFRL-CARO (state: own demand + load of each server)</text>
+    <text style="font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(44.453688 157.06685)">Metrics: SLA violation (task-weighted), latency, URLLC violation and p95 latency, energy, overload, decision time</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3060b7d202">
+   <rect x="2.16" y="2.16" width="401.76" height="182.952"/>
+  </clipPath>
+ </defs>
+</svg>

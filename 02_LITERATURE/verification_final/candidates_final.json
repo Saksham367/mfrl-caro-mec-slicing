@@ -1,0 +1,14 @@
+[
+ {"key":"sutton2018rl","q":"Reinforcement learning: An introduction","year":2018},
+ {"key":"mnih2015dqn","q":"Human-level control through deep reinforcement learning","year":2015,"doi":"10.1038/nature14236"},
+ {"key":"rashid2018qmix","q":"QMIX: Monotonic value function factorisation for deep multi-agent reinforcement learning","year":2018,"dblp":true},
+ {"key":"foerster2018coma","q":"Counterfactual multi-agent policy gradients","year":2018},
+ {"key":"mach2017mecsurvey","q":"Mobile edge computing: A survey on architecture and computation offloading","year":2017},
+ {"key":"shi2016edge","q":"Edge computing: Vision and challenges","year":2016},
+ {"key":"monderer1996potential","q":"Potential games","year":1996},
+ {"key":"ordonezlucena2017slicing","q":"Network slicing for 5G with SDN/NFV: Concepts, architectures, and challenges","year":2017},
+ {"key":"azar1999balanced","q":"Balanced allocations","year":1999},
+ {"key":"dahlin2000stale","q":"Interpreting stale load information","year":2000},
+ {"key":"agarwal2021precipice","q":"Deep reinforcement learning at the edge of the statistical precipice","year":2021,"dblp":true},
+ {"key":"zhang2021marlreview","q":"Multi-agent reinforcement learning: A selected overview of theories and algorithms","year":2021,"dblp":true}
+]

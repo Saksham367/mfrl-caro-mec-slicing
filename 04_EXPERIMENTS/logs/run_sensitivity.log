@@ -1,0 +1,29 @@
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:117: RuntimeWarning: overflow encountered in at
+  np.add.at(self.Q, idx, self.lr * td)
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:116: RuntimeWarning: invalid value encountered in subtract
+  td = r + self.g * q_next - self.Q[idx]
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:117: RuntimeWarning: invalid value encountered in at
+  np.add.at(self.Q, idx, self.lr * td)
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:117: RuntimeWarning: overflow encountered in at
+  np.add.at(self.Q, idx, self.lr * td)
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:117: RuntimeWarning: invalid value encountered in at
+  np.add.at(self.Q, idx, self.lr * td)
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:117: RuntimeWarning: overflow encountered in at
+  np.add.at(self.Q, idx, self.lr * td)
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:116: RuntimeWarning: invalid value encountered in subtract
+  td = r + self.g * q_next - self.Q[idx]
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:117: RuntimeWarning: invalid value encountered in at
+  np.add.at(self.Q, idx, self.lr * td)
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:116: RuntimeWarning: invalid value encountered in subtract
+  td = r + self.g * q_next - self.Q[idx]
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:117: RuntimeWarning: overflow encountered in at
+  np.add.at(self.Q, idx, self.lr * td)
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:116: RuntimeWarning: invalid value encountered in subtract
+  td = r + self.g * q_next - self.Q[idx]
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:117: RuntimeWarning: invalid value encountered in at
+  np.add.at(self.Q, idx, self.lr * td)
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:116: RuntimeWarning: overflow encountered in subtract
+  td = r + self.g * q_next - self.Q[idx]
+C:\Users\Lenovo\OneDrive\Desktop\research\New folder\FINAL_SCI_JOURNAL_PAPER_08_MFRL_CARO\10_CODE\experiments\mec_sim.py:116: RuntimeWarning: overflow encountered in subtract
+  td = r + self.g * q_next - self.Q[idx]
+SENSITIVITY DONE

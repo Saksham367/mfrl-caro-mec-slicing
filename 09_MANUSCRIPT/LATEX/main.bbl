@@ -1,0 +1,103 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{foukas2017slicing}
+X.~Foukas, G.~Patounas, A.~Elmokashfi, M.~K. Marina, {Network Slicing in 5G: Survey and Challenges}, IEEE Communications Magazine 55~(5) (2017) 94--100.
+\newblock \href {https://doi.org/10.1109/mcom.2017.1600951} {\path{doi:10.1109/mcom.2017.1600951}}.
+
+\bibitem{rost2017slicing}
+P.~Rost, C.~Mannweiler, D.~S. Michalopoulos, C.~Sartori, V.~Sciancalepore, N.~Sastry, O.~Holland, S.~Tayade, B.~Han, D.~Bega, D.~Aziz, H.~Bakker, {Network Slicing to Enable Scalability and Flexibility in 5G Mobile Networks}, IEEE Communications Magazine 55~(5) (2017) 72--79.
+\newblock \href {https://doi.org/10.1109/mcom.2017.1600920} {\path{doi:10.1109/mcom.2017.1600920}}.
+
+\bibitem{afolabi2018slicing}
+I.~Afolabi, T.~Taleb, K.~Samdanis, A.~Ksentini, H.~Flinck, {Network Slicing and Softwarization: A Survey on Principles, Enabling Technologies, and Solutions}, IEEE Communications Surveys \& Tutorials 20~(3) (2018) 2429--2453.
+\newblock \href {https://doi.org/10.1109/comst.2018.2815638} {\path{doi:10.1109/comst.2018.2815638}}.
+
+\bibitem{mao2017mec}
+Y.~Mao, C.~You, J.~Zhang, K.~Huang, K.~B. Letaief, {A Survey on Mobile Edge Computing: The Communication Perspective}, IEEE Communications Surveys \& Tutorials 19~(4) (2017) 2322--2358.
+\newblock \href {https://doi.org/10.1109/comst.2017.2745201} {\path{doi:10.1109/comst.2017.2745201}}.
+
+\bibitem{taleb2017mec}
+T.~Taleb, K.~Samdanis, B.~Mada, H.~Flinck, S.~Dutta, D.~Sabella, {On Multi-Access Edge Computing: A Survey of the Emerging 5G Network Edge Cloud Architecture and Orchestration}, IEEE Communications Surveys \& Tutorials 19~(3) (2017) 1657--1681.
+\newblock \href {https://doi.org/10.1109/comst.2017.2705720} {\path{doi:10.1109/comst.2017.2705720}}.
+
+\bibitem{luong2019drl}
+N.~C. Luong, D.~T. Hoang, S.~Gong, D.~Niyato, P.~Wang, Y.-C. Liang, D.~I. Kim, {Applications of Deep Reinforcement Learning in Communications and Networking: A Survey}, IEEE Communications Surveys \& Tutorials 21~(4) (2019) 3133--3174.
+\newblock \href {https://doi.org/10.1109/comst.2019.2916583} {\path{doi:10.1109/comst.2019.2916583}}.
+
+\bibitem{li2018slicing}
+R.~Li, Z.~Zhao, Q.~Sun, C.-L. I, C.~Yang, X.~Chen, M.~Zhao, H.~Zhang, {Deep Reinforcement Learning for Resource Management in Network Slicing}, IEEE Access 6 (2018) 74429--74441.
+\newblock \href {https://doi.org/10.1109/access.2018.2881964} {\path{doi:10.1109/access.2018.2881964}}.
+
+\bibitem{busoniu2008marl}
+L.~Busoniu, R.~Babuska, B.~De~Schutter, {A Comprehensive Survey of Multiagent Reinforcement Learning}, IEEE Transactions on Systems, Man, and Cybernetics, Part C (Applications and Reviews) 38~(2) (2008) 156--172.
+\newblock \href {https://doi.org/10.1109/tsmcc.2007.913919} {\path{doi:10.1109/tsmcc.2007.913919}}.
+
+\bibitem{hernandezleal2019marl}
+P.~Hernandez-Leal, B.~Kartal, M.~E. Taylor, {A survey and critique of multiagent deep reinforcement learning}, Autonomous Agents and Multi-Agent Systems 33~(6) (2019) 750--797.
+\newblock \href {https://doi.org/10.1007/s10458-019-09421-1} {\path{doi:10.1007/s10458-019-09421-1}}.
+
+\bibitem{tan1993iql}
+M.~Tan, {Multi-Agent Reinforcement Learning: Independent vs. Cooperative Agents}, in: Machine Learning Proceedings 1993, Elsevier, 1993, pp. 330--337.
+\newblock \href {https://doi.org/10.1016/b978-1-55860-307-3.50049-6} {\path{doi:10.1016/b978-1-55860-307-3.50049-6}}.
+
+\bibitem{yang2018meanfield}
+Y.~Yang, R.~Luo, M.~Li, M.~Q. Zhou, W.~Zhang, J.~Wang, {Mean Field Multi-Agent Reinforcement Learning}, in: International Conference on Machine Learning (ICML), 2018.
+\newblock \href {https://doi.org/10.48550/arxiv.1802.05438} {\path{doi:10.48550/arxiv.1802.05438}}.
+
+\bibitem{lasry2007mfg}
+J.-M. Lasry, P.-L. Lions, {Mean field games}, Japanese Journal of Mathematics 2~(1) (2007) 229--260.
+\newblock \href {https://doi.org/10.1007/s11537-007-0657-8} {\path{doi:10.1007/s11537-007-0657-8}}.
+
+\bibitem{huang2007lqg}
+M.~Huang, P.~E. Caines, R.~P. Malhame, {Large-Population Cost-Coupled LQG Problems With Nonuniform Agents: Individual-Mass Behavior and Decentralized $\varepsilon$-Nash Equilibria}, IEEE Transactions on Automatic Control 52~(9) (2007) 1560--1571.
+\newblock \href {https://doi.org/10.1109/tac.2007.904450} {\path{doi:10.1109/tac.2007.904450}}.
+
+\bibitem{rosenthal1973congestion}
+R.~W. Rosenthal, {A class of games possessing pure-strategy Nash equilibria}, International Journal of Game Theory 2~(1) (1973) 65--67.
+\newblock \href {https://doi.org/10.1007/bf01737559} {\path{doi:10.1007/bf01737559}}.
+
+\bibitem{henderson2018matters}
+P.~Henderson, R.~Islam, P.~Bachman, J.~Pineau, D.~Precup, D.~Meger, {Deep Reinforcement Learning That Matters}, Proceedings of the AAAI Conference on Artificial Intelligence 32~(1) (2018).
+\newblock \href {https://doi.org/10.1609/aaai.v32i1.11694} {\path{doi:10.1609/aaai.v32i1.11694}}.
+
+\bibitem{mitzenmacher2000old}
+M.~Mitzenmacher, {How useful is old information?}, IEEE Transactions on Parallel and Distributed Systems 11~(1) (2000) 6--20.
+\newblock \href {https://doi.org/10.1109/71.824633} {\path{doi:10.1109/71.824633}}.
+
+\bibitem{mitzenmacher2001two}
+M.~Mitzenmacher, {The power of two choices in randomized load balancing}, IEEE Transactions on Parallel and Distributed Systems 12~(10) (2001) 1094--1104.
+\newblock \href {https://doi.org/10.1109/71.963420} {\path{doi:10.1109/71.963420}}.
+
+\bibitem{chen2016offloading}
+X.~Chen, L.~Jiao, W.~Li, X.~Fu, {Efficient Multi-User Computation Offloading for Mobile-Edge Cloud Computing}, IEEE/ACM Transactions on Networking 24~(5) (2016) 2795--2808.
+\newblock \href {https://doi.org/10.1109/tnet.2015.2487344} {\path{doi:10.1109/tnet.2015.2487344}}.
+
+\bibitem{lowe2017maddpg}
+R.~Lowe, Y.~Wu, A.~Tamar, J.~Harb, P.~Abbeel, I.~Mordatch, {Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments}, in: Advances in Neural Information Processing Systems (NeurIPS), 2017.
+\newblock \href {https://doi.org/10.48550/arxiv.1706.02275} {\path{doi:10.48550/arxiv.1706.02275}}.
+
+\bibitem{kleinrock1975}
+L.~Kleinrock, Queueing Systems, Volume 1: Theory, Wiley, New York, 1975.
+
+\bibitem{zhang2013energy}
+W.~Zhang, Y.~Wen, K.~Guan, D.~Kilper, H.~Luo, D.~O. Wu, {Energy-Optimal Mobile Cloud Computing under Stochastic Wireless Channel}, IEEE Transactions on Wireless Communications 12~(9) (2013) 4569--4581.
+\newblock \href {https://doi.org/10.1109/twc.2013.072513.121842} {\path{doi:10.1109/twc.2013.072513.121842}}.
+
+\bibitem{watkins1992q}
+C.~J. C.~H. Watkins, P.~Dayan, {Q-learning}, Machine Learning 8~(3-4) (1992) 279--292.
+\newblock \href {https://doi.org/10.1007/bf00992698} {\path{doi:10.1007/bf00992698}}.
+
+\bibitem{wilcoxon1945}
+F.~Wilcoxon, {Individual Comparisons by Ranking Methods}, Biometrics Bulletin 1~(6) (1945) 80.
+\newblock \href {https://doi.org/10.2307/3001968} {\path{doi:10.2307/3001968}}.
+
+\bibitem{holm1979}
+S.~Holm, {A Simple Sequentially Rejective Multiple Test Procedure}, Scandinavian Journal of Statistics 6 (1979) 65--70.
+\newblock \href {https://doi.org/10.2307/4615733} {\path{doi:10.2307/4615733}}.
+
+\end{thebibliography}

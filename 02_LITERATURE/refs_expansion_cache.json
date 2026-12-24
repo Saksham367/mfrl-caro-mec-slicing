@@ -1,0 +1,38 @@
+{
+"matignon2012independent": {
+"bib": "@article{matignon2012independent,\n  author = {Matignon, Laetitia and Laurent, Guillaume J. and Le Fort-Piat, Nadine},\n  title = {{Independent reinforcement learners in cooperative Markov games: a survey regarding coordination problems}},\n  year = {2012},\n  doi = {10.1017/s0269888912000057},\n  journal = {The Knowledge Engineering Review},\n  volume = {27},\n  number = {1},\n  pages = {1--31}\n}\n",
+"row": [
+"matignon2012independent",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1017/s0269888912000057",
+"Independent reinforcement learners in cooperative Markov games: a survey regarding coordination problems",
+"The Knowledge Engineering Review 2012",
+"1.00"
+]
+},
+"roughgarden2002selfish": {
+"bib": "@article{roughgarden2002selfish,\n  author = {Roughgarden, Tim and Tardos, \u00c9va},\n  title = {{How bad is selfish routing?}},\n  year = {2002},\n  doi = {10.1145/506147.506153},\n  journal = {Journal of the ACM},\n  volume = {49},\n  number = {2},\n  pages = {236--259}\n}\n",
+"row": [
+"roughgarden2002selfish",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1145/506147.506153",
+"How bad is selfish routing?",
+"Journal of the ACM 2002",
+"1.00"
+]
+},
+"ng1999shaping": {
+"bib": "@article{ng1999shaping,\n  author = {Andrew Ng and Daishi Harada and Stuart Russell},\n  title = {{Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping}},\n  year = {1999},\n  pages = {278--287},\n  url = {http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.48.345}\n}\n",
+"row": [
+"ng1999shaping",
+"VERIFIED",
+"OpenAlex",
+"http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.48.345",
+"Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping",
+" 1999",
+"1.00"
+]
+}
+}

@@ -1,0 +1,27 @@
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lllccc@{}}
+\toprule
+$N$ & Policy & Learning rate; episodes & SLA violation & URLLC violation & Latency (ms) \\
+\midrule
+100 & IQL & 0.01; 200 & 0.106 & 0.025 & 80 \\
+100 & IQL & 0.01; 1000 & 0.077 & 0.000 & 51 \\
+100 & IQL & 0.1; 200 & 0.119 & 0.009 & 143 \\
+100 & IQL & 0.1; 1000 & 0.125 & 0.068 & 72 \\
+100 & MF-Q (MFRL-CARO) & 0.01; 200 & 0.144 & 0.022 & 108 \\
+100 & MF-Q (MFRL-CARO) & 0.01; 1000 & 0.107 & 0.023 & 102 \\
+100 & MF-Q (MFRL-CARO) & 0.1; 200 & 0.195 & 0.068 & 183 \\
+100 & MF-Q (MFRL-CARO) & 0.1; 1000 & 0.180 & 0.075 & 165 \\
+\midrule
+300 & IQL & 0.01; 200 & 0.353 & 0.149 & 436 \\
+300 & IQL & 0.01; 1000 & 0.291 & 0.003 & 439 \\
+300 & IQL & 0.1; 200 & 0.411 & 0.245 & 423 \\
+300 & IQL & 0.1; 1000 & 0.390 & 0.212 & 546 \\
+300 & MF-Q (MFRL-CARO) & 0.01; 200 & 0.355 & 0.130 & 446 \\
+300 & MF-Q (MFRL-CARO) & 0.01; 1000 & 0.360 & 0.154 & 459 \\
+300 & MF-Q (MFRL-CARO) & 0.1; 200 & 0.573 & 0.593 & 508 \\
+300 & MF-Q (MFRL-CARO) & 0.1; 1000 & 0.435 & 0.248 & 448 \\
+\bottomrule
+\end{tabular*}
+
+\smallskip
+{\footnotesize Mean over 10 network instances. The setting of the main analysis (0.01; 200) is that of the source draft. IQL, independent Q-learning.\par}

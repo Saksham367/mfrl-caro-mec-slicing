@@ -1,0 +1,17 @@
+{
+ "determinism_max_abs_diff": {
+  "sla_violation": 0.0,
+  "latency_ms": 0.0,
+  "sla_violation_URLLC": 0.0,
+  "energy_J_per_s": 0.0
+ },
+ "code": {
+  "modules": 8,
+  "lines": 592
+ },
+ "trace_osc": {
+  "greedy": 0.2782349242789639,
+  "iql": 0.040404203550001475,
+  "mfq": 0.36595860520590523
+ }
+}

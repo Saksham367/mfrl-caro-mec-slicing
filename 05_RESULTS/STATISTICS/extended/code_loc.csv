@@ -1,0 +1,9 @@
+module,lines
+evaluation/evaluate.py,49
+evaluation/extended_analysis.py,140
+experiments/mec_sim.py,123
+experiments/run_experiments.py,55
+experiments/run_extended.py,14
+figure_generation/make_figures.py,79
+figure_generation/pubstyle.py,47
+table_generation/make_tables.py,85

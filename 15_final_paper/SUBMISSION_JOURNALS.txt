@@ -1,0 +1,59 @@
+===============================================================================
+PAPER 08 - SUBMISSION TARGETS (SCI / SCIE JOURNALS)
+===============================================================================
+Title : Does mean-field reinforcement learning improve edge-server selection for
+        network slices? A reproducible benchmark against simple and centralised
+        baselines, with a diagnosis of herding
+Type  : Research article (networking; simulation benchmark of learning-based orchestration)
+Authors: Amit Kumar Gupta, Ruchi Rani Garg, Saksham Agarwal,
+         Nripendra Narayan Das* (corresponding: nripendranarayan.das@jaipur.manipal.edu)
+Files : FINAL_PAPER_08.pdf, FINAL_PAPER_08.docx, FINAL_PAPER_08_main.tex,
+        FINAL_PAPER_08_LaTeX.zip (Overleaf-ready, elsarticle), LATEX_src/
+
+IMPORTANT: verify current indexing in the Clarivate Master Journal List
+(https://mjl.clarivate.com) and the Guide for Authors, APC and length limits on
+the day of submission. Submit to ONE journal at a time.
+
+-------------------------------------------------------------------------------
+1. PRIMARY TARGET
+-------------------------------------------------------------------------------
+Computer Communications (Elsevier; SCIE)
+  Why    : networking, edge computing and resource management; benchmark and
+           simulation studies are in scope.
+  Format : elsarticle LaTeX (used here); numbered references; unstructured
+           abstract (this manuscript: about 230 words); 6 keywords.
+  Extras : Highlights (3-5 bullets, <= 85 characters) -> 12_SUBMISSION/HIGHLIGHTS.docx
+           (consider adding: "Mean-field state made agents herd: 3-8x more server switching")
+           Cover letter -> 12_SUBMISSION/COVER_LETTER.docx
+  Portal : Elsevier Editorial Manager (link on the journal home page)
+
+-------------------------------------------------------------------------------
+2. BACKUP JOURNALS (in recommended order)
+-------------------------------------------------------------------------------
+2.1 Computer Networks (Elsevier; SCIE) - elsarticle; highlights.
+2.2 IEEE Transactions on Network and Service Management (IEEE; SCIE)
+    Orchestration and slicing; IEEE template; higher bar on scale/realism.
+2.3 Journal of Network and Computer Applications (Elsevier; SCIE)
+2.4 Future Generation Computer Systems (Elsevier; SCIE) - edge/cloud orchestration.
+2.5 Ad Hoc Networks (Elsevier; SCIE)
+2.6 IEEE Access (IEEE; SCIE; open access, APC)
+2.7 Wireless Networks / Telecommunication Systems (Springer; SCIE)
+    (targets of Papers 07 and 09 - avoid simultaneous submission)
+
+-------------------------------------------------------------------------------
+3. JOURNALS USED BY OTHER PAPERS IN THIS SERIES (avoid parallel submissions)
+-------------------------------------------------------------------------------
+01 J Biomed Inform | 02 Front Med | 03 J Imaging Inform Med | 04 Skin Res Technol |
+05 CMPB | 06 Med Biol Eng Comput | 07 Wireless Networks | 09 Telecommun Syst
+
+-------------------------------------------------------------------------------
+4. BEFORE SUBMITTING - AUTHOR ACTIONS
+-------------------------------------------------------------------------------
+[x] Authors and affiliations inserted (Gupta, Garg, Agarwal, Das*) - verify spelling
+[ ] Add ORCID iDs; confirm CRediT roles, funding and competing interests
+[ ] Add repository URL/DOI for the simulator and raw results
+[ ] Edit the generative-AI declaration to reflect actual use
+[ ] State in the cover letter that the source draft's MFRL-CARO claims were tested
+    and not reproduced, and that the post hoc analyses are labelled as such
+[ ] Suggest 3-5 reviewers without conflicts
+===============================================================================

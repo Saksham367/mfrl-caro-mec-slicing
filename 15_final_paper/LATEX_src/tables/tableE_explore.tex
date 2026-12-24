@@ -1,0 +1,12 @@
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Kendall $\tau$: reward vs} & \multicolumn{2}{c}{Instance load} & Episodes to converge \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}
+$N$ & SLA viol. & Latency & URLLC viol. & Energy & $\rho$ with MF-Q$-$IQL & MF-Q better & IQL / MF-Q \\
+\midrule
+50 & 0.73 & 0.73 & 0.60 & 0.07 & $-$0.01 & 0/10 & 158 / 165.5 \\
+100 & 1.00 & 1.00 & 0.47 & 0.33 & 0.12 & 2/10 & 58.5 / 81 \\
+200 & 1.00 & 0.60 & 0.47 & 0.47 & 0.08 & 2/10 & 142.5 / 152 \\
+300 & 0.73 & 0.33 & 0.07 & 0.07 & $-$0.10 & 4/10 & 76 / 59.5 \\
+\bottomrule
+\end{tabular}

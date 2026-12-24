@@ -1,0 +1,6 @@
+[
+ {"key": "matignon2012independent", "q": "Independent reinforcement learners in cooperative Markov games: a survey regarding coordination problems", "year": 2012, "doi": "10.1017/S0269888912000057"},
+ {"key": "roughgarden2002selfish", "q": "How bad is selfish routing?", "year": 2002, "doi": "10.1145/506147.506153"},
+ {"key": "amodei2016concrete", "q": "Concrete problems in AI safety", "year": 2016, "dblp": true},
+ {"key": "ng1999shaping", "q": "Policy invariance under reward transformations: Theory and application to reward shaping", "year": 1999, "dblp": true}
+]

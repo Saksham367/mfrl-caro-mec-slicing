@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=17cm,paperheight=40cm,margin=0.4cm]{geometry}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{amsmath,amssymb}
+\usepackage{float}
+\pagestyle{empty}
+\begin{document}
+% Implemented in 10_CODE/experiments/mec_sim.py (Agent, run_episode) and experiments/run_experiments.py (job)
+\begin{algorithm}[H]
+
+\begin{algorithmic}[1]
+\Require network instance (servers, slices, types); learning rate $\eta=0.01$, discount $\gamma=0.9$; $E_{\mathrm{train}}=200$ episodes of 100 epochs
+\State $Q[k,m,j,b]\gets 0$ for slice type $k$, demand level $m$, server $j$, load bin $b\in\{0,1,2,3\}$ \Comment{shared within type}
+\For{episode $e=1,\dots,E_{\mathrm{train}}$}
+  \State $\epsilon\gets 1-0.95\,(e-1)/(E_{\mathrm{train}}-1)$
+  \For{epoch $t=1,\dots,100$}
+    \State $b_j\gets \mathrm{bin}\big(\max(\rho^{\mathrm{cpu}}_j,\rho^{\mathrm{net}}_j)\big)$ of epoch $t-1$ for every server $j$ \Comment{mean field}
+    \State each slice $i$: $a_i\gets\arg\max_j Q[k_i,m_i,j,b_j]$, or a random server with probability $\epsilon$ \Comment{simultaneous}
+    \State observe latency $T_i$, energy $E_i$, violation, reward $r_i$ and new demand level $m'_i$
+    \State $Q[k_i,m_i,a_i,b_{a_i}] \mathrel{+}= \eta\,\big(r_i+\gamma\max_j Q[k_i,m'_i,j,b'_j]-Q[k_i,m_i,a_i,b_{a_i}]\big)$
+  \EndFor
+\EndFor
+\State evaluate with $\epsilon=0$ on 20 episodes drawn from the shared evaluation stream; discard the first 5 epochs of each
+\end{algorithmic}
+\end{algorithm}
+
+\end{document}
